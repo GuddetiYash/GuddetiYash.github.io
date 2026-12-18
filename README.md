@@ -2,14 +2,16 @@
 
 Personal portfolio site for Yash Guddeti, Technical Writer bridging documentation, user experience and AI.
 
-Plain HTML and CSS, no build step. Live at **https://guddetiyash.github.io** once GitHub Pages is on.
+Plain HTML, CSS and a little JavaScript, no build step. Brutalist lime and black layout with retro OS windows; motion from GSAP ScrollTrigger and Lenis, and a Vanta NET hero background on desktop (all self-hosted in `assets/vendor/`). Motion switches off for visitors who prefer reduced motion. Live at **https://guddetiyash.github.io** once GitHub Pages is on.
 
 ## Files
 
 | Path | What it is |
 | --- | --- |
 | `index.html` | The whole page: hero, experience, AI workflow, impact, skills and tools, talks, community, contact |
-| `styles.css` | All styling (Plus Jakarta Sans, lime `#D7EC3F` and black) |
+| `styles.css` | All styling (Plus Jakarta Sans + JetBrains Mono, lime `#D7EC3F` and black) |
+| `main.js` | Smooth scroll, scroll reveals, the moving strip and the hero background |
+| `assets/vendor/` | GSAP, ScrollTrigger, Lenis, three.js and Vanta NET |
 | `assets/img/` | Photo and favicon |
 | `assets/logos/` | Tool logos |
 | `assets/fonts/` | Self-hosted Plus Jakarta Sans |
