@@ -1,312 +1,232 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yash Guddeti · Technical Writer</title>
-  <meta name="description" content="Yash Guddeti, Technical Writer bridging documentation, user experience and AI. Release notes, product docs, in-app guides, docs for AI, and conference talks.">
-  <meta property="og:title" content="Yash Guddeti · Technical Writer">
-  <meta property="og:description" content="Technical Writer bridging documentation, user experience and AI.">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="https://guddetiyash.github.io/assets/img/photo.jpg">
-  <meta name="theme-color" content="#0e0e0d">
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/vendor/lenis.css">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yash Docs · Yash Guddeti, Technical Writer</title>
+<meta name="description" content="Yash Guddeti's portfolio, written as a documentation site.">
+<meta name="claude:search" content="Yash Guddeti portfolio preview, documentation site theme: sidebar, search, on this page, changelog">
+<link rel="icon" href="assets/img/favicon.svg">
+<link rel="stylesheet" href="assets/vendor/lenis.css">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-
-<header class="nav">
-  <div class="wrap nav-in">
-    <a class="logo" href="#top" aria-label="Yash Guddeti, home"><span class="cursor" aria-hidden="true"></span>yash.guddeti</a>
-    <nav aria-label="Sections">
-      <a href="#changelog">Experience</a>
-      <a href="#ai">AI</a>
-      <a href="#desktop">Tools</a>
-      <a href="#talks">Talks</a>
-      <a class="btn btn-sm" href="#contact">Contact</a>
-    </nav>
-  </div>
+<header class="top">
+  <button class="menu" id="menu" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+  <a class="brand" href="#intro"><span class="logo">Y</span>Yash Docs</a>
+  <label class="ver"><span class="sr">Version</span>
+    <select id="ver"><option>v3.0 (current)</option><option>v2.0 · Netra Labs</option><option>v1.0 · Birdvision</option></select>
+  </label>
+  <button class="search" id="openSearch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span><kbd>⌘K</kbd></button>
+  <a class="top-cta" href="#contact">Contact</a>
 </header>
 
-<main id="main">
+<div class="layout">
+  <nav class="side" id="side" aria-label="Docs">
+    <p class="grp">Get started</p>
+    <a href="#intro">Introduction</a>
+    <a href="#quickstart">Quick start</a>
+    <p class="grp">Guides</p>
+    <a href="#experience">Experience</a>
+    <a href="#ai">AI workflow</a>
+    <a href="#impact">Impact</a>
+    <p class="grp">Reference</p>
+    <a href="#skills">Skills API</a>
+    <a href="#tools">Tools</a>
+    <a href="#talks">Talks</a>
+    <a href="#community">Community and education</a>
+    <p class="grp">Support</p>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="scrim" id="scrim"></div>
 
-  <!-- 01 HERO -->
-  <section class="hero" id="top">
-    <div class="hero-net" id="net" aria-hidden="true"></div>
-    <div class="wrap hero-in">
-      <div class="hero-copy">
-        <p class="meta"><span class="dot"></span>Technical Writer · Pune, India · open to roles abroad</p>
-        <h1 class="hero-title">
-          <span class="line"><span>Docs people</span></span>
-          <span class="line"><span>actually <span class="acc">use</span></span></span>
-        </h1>
-        <p class="hero-sub">Technical Writer bridging documentation, user experience and AI. I write release notes, product docs, knowledge bases and in-app guides for enterprise energy software, and shape docs into the source of truth for AI assistants.</p>
-        <div class="cta">
-          <a class="btn" href="#contact">Get in touch</a>
-          <a class="btn btn-ghost" href="assets/cv/Yash_Guddeti_Resume.pdf" download>Download resume</a>
+  <main class="doc" id="doc">
+    <p class="crumbs">Docs <span>/</span> Get started <span>/</span> <b id="crumb">Introduction</b></p>
+
+    <section id="intro" class="hero">
+      <div class="hero-txt">
+        <p class="tag"><span class="dot"></span>Open to roles in India and abroad</p>
+        <h1>Technical Writer bridging documentation, user experience and AI</h1>
+        <p class="lead">Hi, I'm Yash Guddeti. I write release notes, product docs, knowledge bases, in-app guides and videos for an enterprise energy simulation suite, and I use AI to ship them faster.</p>
+        <div class="row">
+          <a class="b b-main" href="#quickstart">Read the quick start</a>
+          <a class="b" href="assets/cv/Yash_Guddeti_Resume.pdf" download>Download resume</a>
         </div>
       </div>
+      <figure class="pic"><img src="assets/img/photo.jpg" alt="Portrait of Yash Guddeti" width="640" height="740"><figcaption>yash.jpg · Pune, India</figcaption></figure>
+    </section>
 
-      <figure class="win win-photo">
-        <div class="win-bar"><span class="sq"></span><span class="sq"></span><span class="sq"></span><span class="fname">yash.jpg</span></div>
-        <div class="win-body">
-          <img src="assets/img/photo.jpg" alt="Portrait of Yash Guddeti" width="640" height="740">
-        </div>
-        <figcaption class="win-status"><span>Technical Writer</span><span>Pune, IN</span></figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <!-- SCROLL STRIP -->
-  <div class="strip" aria-hidden="true">
-    <div class="strip-track">
-      <span>Release notes</span><i>/</i><span>Product docs</span><i>/</i><span>Knowledge bases</span><i>/</i><span>In-app guides</span><i>/</i><span>Docs for AI</span><i>/</i><span>Video walkthroughs</span><i>/</i><span>API references</span><i>/</i><span>Release notes</span><i>/</i><span>Product docs</span><i>/</i><span>Knowledge bases</span>
-    </div>
-  </div>
-
-  <!-- 02 NUMBERS -->
-  <section class="numbers wrap" aria-label="At a glance">
-    <div class="num reveal"><span class="idx">01</span><b>3+</b><p>Years in technical writing</p></div>
-    <div class="num reveal"><span class="idx">02</span><b>~200</b><p>Pendo in-app guides built</p></div>
-    <div class="num reveal"><span class="idx">03</span><b>4×</b><p>Faster release notes with AI</p></div>
-    <div class="num reveal"><span class="idx">04</span><b>8</b><p>Products documented</p></div>
-  </section>
-
-  <!-- 03 EXPERIENCE AS CHANGELOG -->
-  <section class="section wrap" id="changelog">
-    <header class="sec-head reveal">
-      <span class="idx">03</span>
-      <h2>Experience, written as release notes</h2>
-      <p>Because that's what I ship every month</p>
-    </header>
-
-    <div class="win win-wide reveal">
-      <div class="win-bar"><span class="sq"></span><span class="sq"></span><span class="sq"></span><span class="fname">changelog.md</span></div>
-      <div class="win-body log">
-
-        <article class="rel">
-          <div class="rel-side">
-            <span class="ver ver-now">v3.0 · current</span>
-            <span class="date">Sept 2024 – present</span>
-          </div>
-          <div class="rel-main">
-            <h3>Associate Technical Writer</h3>
-            <p class="co">Energy Exemplar · Pune · energy market simulation software</p>
-            <ul class="changes">
-              <li><span class="tag tag-new">Added</span><span>Own <b>monthly release notes for PLEXOS Cloud and PLEXOS Desktop</b> since Jan 2025. An AI-assisted workflow cut turnaround from about a month to about a week.</span></li>
-              <li><span class="tag tag-new">Added</span><span>Wrote the <b>complete documentation for Adapt 2 and AURORA</b>, and maintain the knowledge base for every product, filling gaps and helping reduce support tickets.</span></li>
-              <li><span class="tag tag-new">Added</span><span>Document the <b>AI product lineup</b>: PLEXOS Automate, Analyze, Intelligence and Assist. My docs are now the dataset and source of truth for <b>PLEXOS Intelligence AI</b>.</span></li>
-              <li><span class="tag tag-imp">Improved</span><span>Designed and shipped <b>~200 Pendo in-app guides</b> for onboarding and feature adoption, styled with AI-generated CSS.</span></li>
-              <li><span class="tag tag-imp">Improved</span><span>Produce walkthrough, learning-series and intro videos for all products.</span></li>
-              <li><span class="tag tag-imp">Improved</span><span><b>Proposed GitBook</b>, which the organization adopted as its documentation platform. I publish through a Git repo.</span></li>
-              <li><span class="tag tag-exp">Experimental</span><span>Built a <b>prototype authoring and publishing tool with AI</b> as a RoboHelp alternative, and bring ideas to every AI hackathon.</span></li>
-            </ul>
-            <div class="chips">
-              <span class="chip chip-ink">PLEXOS Cloud</span><span class="chip chip-ink">PLEXOS Desktop</span><span class="chip">Adapt 2</span><span class="chip">AURORA</span><span class="chip chip-lime">PLEXOS Automate</span><span class="chip chip-lime">PLEXOS Analyze</span><span class="chip chip-lime">PLEXOS Intelligence</span><span class="chip chip-lime">PLEXOS Assist</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="rel">
-          <div class="rel-side">
-            <span class="ver">v2.0</span>
-            <span class="date">May – Sept 2024</span>
-          </div>
-          <div class="rel-main">
-            <h3>Technical Writer</h3>
-            <p class="co">Netra Labs · Pune · AI/ML solutions</p>
-            <ul class="changes">
-              <li><span class="tag tag-new">Added</span><span>Technical documentation for AI/ML solutions: architecture overviews, model pipelines and deployment workflows.</span></li>
-              <li><span class="tag tag-new">Added</span><span>Internal SOPs, API references and onboarding docs that sped up platform adoption.</span></li>
-              <li><span class="tag tag-imp">Improved</span><span>UX microcopy and wireframe annotations, kept in step with features across Agile sprints.</span></li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="rel">
-          <div class="rel-side">
-            <span class="ver">v1.0</span>
-            <span class="date">Sept 2023 – Apr 2024</span>
-          </div>
-          <div class="rel-main">
-            <h3>Technical Writer Intern</h3>
-            <p class="co">Birdvision Consulting · Pune</p>
-            <ul class="changes">
-              <li><span class="tag tag-new">Added</span><span>Help center articles and process documentation for B2B platforms.</span></li>
-              <li><span class="tag tag-new">Added</span><span>REST API documentation with Swagger and Postman.</span></li>
-            </ul>
-          </div>
-        </article>
-
+    <section id="quickstart">
+      <h2><a href="#quickstart">Quick start</a></h2>
+      <p>The short version, if you have thirty seconds.</p>
+      <div class="stats">
+        <div><b data-n="3" data-s="+">3+</b><span>Years in technical writing</span></div>
+        <div><b data-n="200" data-p="~">~200</b><span>Pendo in-app guides</span></div>
+        <div><b data-n="4" data-s="×">4×</b><span>Faster release notes</span></div>
+        <div><b data-n="8">8</b><span>Products documented</span></div>
       </div>
-    </div>
-  </section>
+      <div class="call note"><b>Note</b><p>Currently Associate Technical Writer at Energy Exemplar, documenting PLEXOS and its AI lineup since September 2024.</p></div>
+    </section>
 
-  <!-- 04 AI -->
-  <section class="section-dark" id="ai">
-    <div class="wrap">
-      <header class="sec-head reveal">
-        <span class="idx">04</span>
-        <h2>AI in my documentation workflow</h2>
-        <p>Where AI makes the docs better, and where the docs make the AI better</p>
-      </header>
-      <ol class="ai-list">
-        <li class="reveal"><span class="ai-n">01</span><h3>Docs as AI source of truth</h3><p>Structure product documentation so it serves as the dataset behind PLEXOS Intelligence, the company's AI assistant.</p></li>
-        <li class="reveal"><span class="ai-n">02</span><h3>AI-drafted release notes</h3><p>Draft monthly release notes with AI from engineering input, then review and edit. Ready in about a week instead of a month.</p></li>
-        <li class="reveal"><span class="ai-n">03</span><h3>Tools, not just docs</h3><p>Prototyped an in-house authoring and publishing tool with AI coding assistants, and wrote the CSS for Pendo guides with AI.</p></li>
-        <li class="reveal"><span class="ai-n">04</span><h3>Docs-as-code with AI</h3><p>Update GitBook through its Git repo with AI help, and pitch new workflows at company hackathons.</p></li>
+    <section id="experience">
+      <h2><a href="#experience">Experience</a></h2>
+      <p>Written as a changelog. Newest release first.</p>
+      <ol class="log">
+        <li>
+          <div class="lh"><code class="v on">v3.0</code><h3>Associate Technical Writer · Energy Exemplar</h3><span class="when">Sept 2024 – present</span></div>
+          <p class="co">Energy market simulation software</p>
+          <ul>
+            <li><span class="k add">Added</span><span>Monthly release notes for <b>PLEXOS Cloud and PLEXOS Desktop</b> since January 2025.</span></li>
+            <li><span class="k imp">Improved</span><span>Release notes turnaround from about a month to about a week, with an AI-assisted workflow.</span></li>
+            <li><span class="k add">Added</span><span>Complete documentation for <b>Adapt 2 and AURORA</b>, and the knowledge base for every product.</span></li>
+            <li><span class="k add">Added</span><span>Docs for the AI lineup: PLEXOS Automate, Analyze, Intelligence and Assist. These docs are the source of truth for <b>PLEXOS Intelligence AI</b>.</span></li>
+            <li><span class="k add">Added</span><span>About <b>200 Pendo in-app guides</b> for onboarding and feature adoption.</span></li>
+            <li><span class="k add">Added</span><span>Walkthrough, learning-series and intro videos for all products.</span></li>
+            <li><span class="k imp">Improved</span><span>Proposed <b>GitBook</b>, which was adopted org-wide as the documentation platform.</span></li>
+            <li><span class="k exp">Experimental</span><span>Built a prototype authoring tool with AI as a RoboHelp alternative. Joins every company hackathon.</span></li>
+          </ul>
+        </li>
+        <li>
+          <div class="lh"><code class="v">v2.0</code><h3>Technical Writer · Netra Labs</h3><span class="when">May – Sept 2024</span></div>
+          <p class="co">AI/ML solutions</p>
+          <ul>
+            <li><span class="k add">Added</span><span>Documentation for AI/ML solutions: architecture overviews, model pipelines and deployment workflows.</span></li>
+            <li><span class="k add">Added</span><span>Internal SOPs, API references and onboarding docs.</span></li>
+            <li><span class="k add">Added</span><span>UX microcopy and wireframe annotations across Agile sprints.</span></li>
+          </ul>
+        </li>
+        <li>
+          <div class="lh"><code class="v">v1.0</code><h3>Technical Writer Intern · Birdvision Consulting</h3><span class="when">Sept 2023 – Apr 2024</span></div>
+          <ul>
+            <li><span class="k add">Added</span><span>Help center articles and process documentation for B2B platforms.</span></li>
+            <li><span class="k add">Added</span><span>REST API documentation with Swagger and Postman.</span></li>
+          </ul>
+        </li>
       </ol>
-      <div class="ai-tools reveal">
-        <span class="mono">daily_tools =</span>
-        <span class="chip chip-w"><img src="assets/logos/openai.svg" alt="">ChatGPT</span>
-        <span class="chip chip-w"><img src="assets/logos/claude.svg" alt="">Claude</span>
-        <span class="chip chip-w"><img src="assets/logos/copilot.svg" alt="">GitHub Copilot</span>
-        <span class="chip chip-w"><img src="assets/logos/opencode.svg" alt="">OpenCode</span>
+    </section>
+
+    <section id="ai">
+      <h2><a href="#ai">AI workflow</a></h2>
+      <p>How a release note moves from engineering to customers.</p>
+      <ol class="steps">
+        <li><b>Engineering input</b><span>Tickets, PRs and notes from the product teams</span></li>
+        <li><b>AI first draft</b><span>ChatGPT, Claude or Copilot turns input into a structured draft</span></li>
+        <li><b>Review and edit</b><span>I check accuracy, voice and what users actually need</span></li>
+        <li class="on"><b>Published</b><span>GitBook, the knowledge base and in-app guides</span></li>
+      </ol>
+      <div class="bars">
+        <div class="bar"><span>Before</span><i><em style="--w:100%"></em></i><code>~1 month</code></div>
+        <div class="bar"><span>Now</span><i><em class="on" style="--w:25%"></em></i><code>~1 week</code></div>
       </div>
-    </div>
-  </section>
-
-  <!-- 05 IMPACT -->
-  <section class="section wrap" id="impact">
-    <header class="sec-head reveal">
-      <span class="idx">05</span>
-      <h2>What changed because of the work</h2>
-    </header>
-    <div class="impact">
-      <div class="imp imp-lime reveal"><b>1 month → 1 week</b><p>Release notes turnaround after moving to an AI-assisted workflow</p></div>
-      <div class="imp reveal"><b>~200</b><p>Pendo in-app guides for onboarding and feature adoption</p></div>
-      <div class="imp reveal"><b>Org-wide</b><p>GitBook, which I proposed, adopted as the documentation platform</p></div>
-      <div class="imp reveal"><b>Every product</b><p>Knowledge base filled in and maintained</p></div>
-      <div class="imp reveal"><b>Fewer tickets</b><p>Better self-serve docs and in-app help reduced support tickets</p></div>
-      <div class="imp imp-ink reveal"><b>Monthly</b><p>PLEXOS Cloud and Desktop release notes, every cycle since Jan 2025</p></div>
-    </div>
-  </section>
-
-  <!-- 06 SKILLS + TOOLS DESKTOP -->
-  <section class="section wrap" id="desktop">
-    <header class="sec-head reveal">
-      <span class="idx">06</span>
-      <h2>Skills, and the tools on my desktop</h2>
-    </header>
-    <div class="two">
-      <div class="win reveal">
-        <div class="win-bar"><span class="sq"></span><span class="sq"></span><span class="sq"></span><span class="fname">skills.txt</span></div>
-        <div class="win-body skills">
-          <h3>Documentation</h3>
-          <div class="chips"><span class="chip">Release notes</span><span class="chip">Product documentation</span><span class="chip">Knowledge base</span><span class="chip">Information architecture</span><span class="chip">API documentation</span><span class="chip">SOPs</span><span class="chip">Style guides</span><span class="chip">Agile / Scrum</span></div>
-          <h3>User experience</h3>
-          <div class="chips"><span class="chip">In-app guidance</span><span class="chip">Onboarding flows</span><span class="chip">UX microcopy</span><span class="chip">Accessibility</span><span class="chip">Video walkthroughs</span></div>
-          <h3>AI and docs-as-code</h3>
-          <div class="chips"><span class="chip chip-lime">AI-assisted authoring</span><span class="chip chip-lime">Prompt design</span><span class="chip chip-lime">Docs for AI / RAG</span><span class="chip chip-lime">Git workflows</span><span class="chip chip-lime">DITA and Markdown</span></div>
-        </div>
+      <div class="grid2">
+        <div class="card"><h3>Docs as AI source of truth</h3><p>Product docs structured as the dataset behind PLEXOS Intelligence, the company's AI assistant.</p></div>
+        <div class="card"><h3>Tools, not just docs</h3><p>An authoring tool prototype built with AI coding assistants, and AI-written CSS for Pendo guides.</p></div>
+        <div class="card"><h3>Docs-as-code</h3><p>GitBook updates through its Git repo, so docs ship like software.</p></div>
+        <div class="card"><h3>Hackathons</h3><p>Every company AI hackathon, pitching new ideas and workflows.</p></div>
       </div>
-      <div class="desk reveal">
-        <div class="desk-bar"><span class="mono">~/tools</span><span class="mono" id="clock">Pune</span></div>
-        <div class="icons">
-          <div class="ico"><i><img src="assets/logos/gitbook.svg" alt=""></i><span>GitBook</span></div>
-          <div class="ico"><i><img src="assets/logos/robohelp.svg" alt=""></i><span>RoboHelp</span></div>
-          <div class="ico"><i class="txt">DITA</i><span>DITA</span></div>
-          <div class="ico"><i class="txt">&lt;/&gt;</i><span>OxygenXML</span></div>
-          <div class="ico"><i><img src="assets/logos/pendo.svg" alt=""></i><span>Pendo</span></div>
-          <div class="ico"><i><img src="assets/logos/markdown.svg" alt=""></i><span>Markdown</span></div>
-          <div class="ico"><i><img src="assets/logos/git.svg" alt=""></i><span>Git</span></div>
-          <div class="ico"><i><img src="assets/logos/adobecc.svg" alt=""></i><span>Creative Cloud</span></div>
-          <div class="ico"><i><img src="assets/logos/snagit.svg" alt=""></i><span>Snagit</span></div>
-          <div class="ico"><i><img src="assets/logos/camtasia.svg" alt=""></i><span>Camtasia</span></div>
-          <div class="ico"><i><img src="assets/logos/docusaurus.svg" alt=""></i><span>Docusaurus</span></div>
-          <div class="ico"><i><img src="assets/logos/vscode.svg" alt=""></i><span>VS Code</span></div>
-        </div>
+      <div class="call tip"><b>Tip</b><p>AI writes the first draft. A writer still decides what is true, what is clear and what the user needs next.</p></div>
+    </section>
+
+    <section id="impact">
+      <h2><a href="#impact">Impact</a></h2>
+      <table class="tbl">
+        <thead><tr><th>Area</th><th>Result</th></tr></thead>
+        <tbody>
+          <tr><td>Release notes</td><td>Shipped monthly since January 2025, ready in about a week</td></tr>
+          <tr><td>Support</td><td>Filled doc gaps and kept the knowledge base current, with fewer support tickets</td></tr>
+          <tr><td>In-app help</td><td>About 200 Pendo guides across products</td></tr>
+          <tr><td>Platform</td><td>GitBook proposed and adopted as the company's doc platform</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="skills">
+      <h2><a href="#skills">Skills API</a></h2>
+      <p>Call <code>yash.skills()</code> to see what I bring to a docs team.</p>
+      <div class="code">
+        <div class="code-h"><span>GET /v3/skills</span><button class="copy" data-copy="skills">Copy</button></div>
+<pre id="skills-json"><span class="p">{</span>
+  <span class="key">"writing"</span>: [<span class="s">"release notes"</span>, <span class="s">"product docs"</span>, <span class="s">"API references"</span>, <span class="s">"knowledge base"</span>, <span class="s">"UX microcopy"</span>],
+  <span class="key">"in_app"</span>: [<span class="s">"Pendo guides"</span>, <span class="s">"onboarding flows"</span>],
+  <span class="key">"video"</span>: [<span class="s">"walkthroughs"</span>, <span class="s">"learning series"</span>, <span class="s">"product intros"</span>],
+  <span class="key">"ai"</span>: [<span class="s">"AI-assisted drafting"</span>, <span class="s">"docs as AI dataset"</span>, <span class="s">"prompting"</span>],
+  <span class="key">"docs_as_code"</span>: [<span class="s">"Markdown"</span>, <span class="s">"Git"</span>, <span class="s">"GitBook"</span>, <span class="s">"Docusaurus"</span>, <span class="s">"DITA"</span>],
+  <span class="key">"accessibility"</span>: <span class="n">true</span>
+<span class="p">}</span></pre>
       </div>
-    </div>
-  </section>
+      <table class="tbl params">
+        <thead><tr><th>Parameter</th><th>Type</th><th>Description</th></tr></thead>
+        <tbody>
+          <tr><td><code>audience</code></td><td><code>string</code></td><td>Developers, analysts or end users. Docs adapt to each</td></tr>
+          <tr><td><code>format</code></td><td><code>string</code></td><td>Article, release note, in-app guide or video</td></tr>
+          <tr><td><code>accessible</code></td><td><code>boolean</code></td><td>Always true. Talks on neuroaccessible docs available below</td></tr>
+        </tbody>
+      </table>
+    </section>
 
-  <!-- 07 TALKS -->
-  <section class="section wrap" id="talks">
-    <header class="sec-head reveal">
-      <span class="idx">07</span>
-      <h2>On stage</h2>
-      <p>Conference talks, all co-presented with Kalyani Desai</p>
-    </header>
+    <section id="tools">
+      <h2><a href="#tools">Tools</a></h2>
+      <div class="tools" id="toolList"></div>
+    </section>
 
-    <div class="win win-wide reveal">
-      <div class="win-bar"><span class="sq"></span><span class="sq"></span><span class="sq"></span><span class="fname">talks/</span></div>
-      <div class="win-body talks">
-        <div class="talk talk-feature">
-          <span class="mono">IndiaFOSS 2026 · Bengaluru</span>
-          <b>404: Empathy<br>Not Found</b>
-          <span class="soon">Recording coming soon</span>
-        </div>
-        <a class="talk" href="https://youtu.be/9_N5_aTu5P8" target="_blank" rel="noopener">
-          <div class="thumb"><img src="https://i.ytimg.com/vi/9_N5_aTu5P8/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></div>
-          <span class="mono">DevConf.IN 2026 · Pune</span>
-          <h3>Will AI Replace Writers? No, But It Will Replace Writers Who Don't Evolve &amp; Adapt</h3>
-        </a>
-        <a class="talk" href="https://youtu.be/XQ-hOq0UP2M" target="_blank" rel="noopener">
-          <div class="thumb"><img src="https://i.ytimg.com/vi/XQ-hOq0UP2M/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></div>
-          <span class="mono">DevConf.IN 2026 · Pune</span>
-          <h3>Cognitive A11y: Designing Neuroaccessible Docs for Neurodivergent Minds</h3>
-        </a>
-        <a class="talk" href="https://youtu.be/mVeOitKAd5Q" target="_blank" rel="noopener">
-          <div class="thumb"><img src="https://i.ytimg.com/vi/mVeOitKAd5Q/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></div>
-          <span class="mono">DevConf.IN 2025 · Pune</span>
-          <h3>No User Left Behind: Bridging Accessibility and Documentation</h3>
-        </a>
-        <a class="talk" href="https://youtu.be/vXyLxQpw-1s" target="_blank" rel="noopener">
-          <div class="thumb"><img src="https://i.ytimg.com/vi/vXyLxQpw-1s/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></div>
-          <span class="mono">DevConf.IN 2025 · Pune</span>
-          <h3>Open Docs, Open Doors: Getting Started with Open Source Documentation</h3>
-        </a>
+    <section id="talks">
+      <h2><a href="#talks">Talks</a></h2>
+      <p>All co-presented with Kalyani Desai.</p>
+      <div class="talks" id="talkList"></div>
+    </section>
+
+    <section id="community">
+      <h2><a href="#community">Community and education</a></h2>
+      <dl class="dl">
+        <div><dt>GDG Pune</dt><dd>Content team contributor since 2023</dd></div>
+        <div><dt>Cloud Native Day Pune</dt><dd>Content team lead, 2024</dd></div>
+        <div><dt>Education</dt><dd>BE Electronics and Communication, Trinity Academy of Engineering, 2024</dd></div>
+      </dl>
+    </section>
+
+    <section id="contact">
+      <h2><a href="#contact">Contact</a></h2>
+      <div class="call ok"><b>Open to work</b><p>Technical writing roles in India or abroad. Email is the fastest way to reach me.</p></div>
+      <div class="code small">
+        <div class="code-h"><span>Email</span><button class="copy" data-copy="mail">Copy</button></div>
+        <pre id="mail-txt">guddetiyash@gmail.com</pre>
       </div>
-    </div>
-  </section>
-
-  <!-- 08 COMMUNITY + EDUCATION -->
-  <section class="section wrap two">
-    <div class="win reveal">
-      <div class="win-bar"><span class="sq"></span><span class="sq"></span><span class="sq"></span><span class="fname">community.md</span></div>
-      <div class="win-body">
-        <ul class="list">
-          <li><span class="mono">2023 – now</span><div><b>Content Team Contributor, GDG Pune</b><p>Google Developer Groups Pune, for 3+ years</p></div></li>
-          <li><span class="mono">2024</span><div><b>Content Team Lead, Cloud Native Day Pune</b><p>Led the content team for the conference</p></div></li>
-        </ul>
+      <div class="row">
+        <a class="b b-main" href="mailto:guddetiyash@gmail.com">Email me</a>
+        <a class="b" href="https://www.linkedin.com/in/guddetiyash" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="b" href="https://github.com/GuddetiYash" target="_blank" rel="noopener">GitHub</a>
       </div>
-    </div>
-    <div class="win reveal">
-      <div class="win-bar"><span class="sq"></span><span class="sq"></span><span class="sq"></span><span class="fname">education.md</span></div>
-      <div class="win-body">
-        <ul class="list">
-          <li><span class="mono">2024</span><div><b>Bachelor of Engineering, Electronics and Communication</b><p>Trinity Academy of Engineering, Pune · Honors in AI and Machine Learning</p></div></li>
-        </ul>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- 09 CONTACT -->
-  <section class="contact" id="contact">
-    <div class="wrap">
-      <p class="mono">09 · contact</p>
-      <h2 class="contact-title"><a href="mailto:guddetiyash@gmail.com">Let's write<br>something useful</a></h2>
-      <div class="contact-row">
-        <a class="btn btn-ink" href="mailto:guddetiyash@gmail.com">guddetiyash@gmail.com</a>
-        <a class="btn btn-line" href="https://www.linkedin.com/in/guddetiyash" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn btn-line" href="https://github.com/GuddetiYash" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn btn-line" href="assets/cv/Yash_Guddeti_Resume.pdf" download>Resume (PDF)</a>
-      </div>
+    <div class="helpful" id="helpful">
+      <span>Was this page helpful?</span>
+      <button data-h="yes">Yes</button><button data-h="no">No</button>
+      <span class="thanks" id="thanks" hidden>Thanks. Feedback like this is how docs get better.</span>
     </div>
-  </section>
-</main>
+    <nav class="pn">
+      <a href="#intro"><span>Previous</span>Introduction</a>
+      <a href="#contact" class="nx"><span>Next</span>Contact</a>
+    </nav>
+    <footer class="foot">© 2026 Yash Guddeti · Last updated December 2026</footer>
+  </main>
 
-<footer class="foot wrap">
-  <span class="mono">© <span id="yr">2026</span> Yash Guddeti</span>
-  <a class="mono" href="#top">Back to top ↑</a>
-</footer>
+  <aside class="toc" aria-label="On this page">
+    <p class="grp">On this page</p>
+    <div id="tocList"></div>
+  </aside>
+</div>
 
-<script src="assets/vendor/gsap.min.js" defer></script>
-<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
-<script src="assets/vendor/lenis.min.js" defer></script>
-<script src="main.js" defer></script>
+<div class="sm" id="sm" hidden>
+  <div class="sm-box" role="dialog" aria-label="Search">
+    <div class="sm-in"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" placeholder="Search Yash Docs" autocomplete="off"><kbd>Esc</kbd></div>
+    <ul id="res"></ul>
+  </div>
+</div>
+<div class="toast" id="toast" hidden>Copied</div>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="docs.js"></script>
 </body>
 </html>
