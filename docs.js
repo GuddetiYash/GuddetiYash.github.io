@@ -5,7 +5,7 @@
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Data blocks
-  const tools = [['gitbook', 'GitBook'], ['robohelp', 'RoboHelp'], [null, 'DITA', 'DITA'], [null, 'OxygenXML', '&lt;/&gt;'], ['pendo', 'Pendo'], ['markdown', 'Markdown'], ['git', 'Git'], ['adobecc', 'Creative Cloud'], ['snagit', 'Snagit'], ['camtasia', 'Camtasia'], ['docusaurus', 'Docusaurus'], ['vscode', 'VS Code']];
+  const tools = [['gitbook', 'GitBook'], ['robohelp', 'RoboHelp'], [null, 'DITA', 'DITA'], [null, 'OxygenXML', '&lt;/&gt;'], ['pendo', 'Pendo'], ['markdown', 'Markdown'], ['git', 'Git'], ['adobecc', 'Creative Cloud'], ['snagit', 'Snagit'], ['camtasia', 'Camtasia'], ['docusaurus', 'Docusaurus'], ['vscode', 'VS Code'], ['jira', 'Jira'], ['confluence', 'Confluence'], ['postman', 'Postman'], ['swagger', 'Swagger'], ['asciidoctor', 'AsciiDoc'], ['html5', 'HTML']];
   $('#toolList').innerHTML = tools.map(([f, n, t]) => `<div class="tool"><i>${f ? `<img src="assets/logos/${f}.svg" alt="">` : t}</i>${n}</div>`).join('');
   const talks = [
     ['IndiaFOSS 2026 · Bengaluru', '404: Empathy Not Found', null],

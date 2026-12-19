@@ -129,7 +129,7 @@ p { margin: 0 0 16px; color: var(--t2); }
 .code-h { display: flex; align-items: center; justify-content: space-between; padding: 8px 8px 8px 16px; border-bottom: 1px solid rgba(255, 255, 255, .08); font: 12px 'Mono'; color: #9a9a92; }
 .copy { font: 500 12px 'Jakarta'; color: #e9e9e2; background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .1); border-radius: 6px; padding: 4px 10px; cursor: pointer; transition: background-color .15s; }
 .copy:hover { background: rgba(255, 255, 255, .16); }
-pre { margin: 0; padding: 16px; font-size: 13px; line-height: 1.7; overflow-x: auto; }
+pre { margin: 0; padding: 16px; font-size: 13px; line-height: 1.7; overflow-x: auto; white-space: pre-wrap; }
 .key { color: var(--lime); } .s { color: #e9e9e2; } .n { color: #9fd0ff; } .p { color: #9a9a92; }
 .code.small pre { font-size: 15px; }
 
